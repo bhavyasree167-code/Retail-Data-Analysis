@@ -1,0 +1,8 @@
+RETAIL SALES ANALYSIS REPORT
+
+Total Revenue: 264300
+
+Category Sales:
+Category
+Accessories     38300
+Electronics    226000
